@@ -9,7 +9,7 @@ Résumé des bugs / corrections apportés
 *J'ai encore un peu de mal à bien capter la logique aled*
 
 **Problème :**
-C'est le bug que j'ai eu au "[Palier #2 bloqué](https://discord.com/channels/@me/1421570598055972935/1435375177868378203)".
+C'est le bug que j'ai eu au "Palier #2 bloqué" (l'img).
 L'ancienne fonction `Carve un chemin garanti` ne creusait qu'**une seule** case par rangée (`AT(m,r,c)`). Si le chemin généré aléatoirement partait en diagonale (par exemple de `(r, c)` à `(r+1, c+1)`), il ne garantissait pas que les cases "pont" `(r, c+1)` ou `(r+1, c)` soient ouvertes. Le joueur se retrouvait donc bloqué par un mur (`X`) qui avait été placé lors de la première étape de remplissage.
 
 **Solution :**
