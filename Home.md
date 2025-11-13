@@ -16,12 +16,12 @@ Le projet a couvert toutes les étapes initialement demandées par les consignes
 
 | Étape | Description | Statut |
 | :--- | :--- | :--- |
-| **Étape 1** : Génération Créatures | Système de génération de créatures marines (Kraken, Requin, etc.) avec rareté pondérée et groupes de monstres. | ✅ Terminé |
-| **Étape 2 & 3** : Combat | Système de combat au tour par tour, gestion de la Fatigue et consommation d'Oxygène, et attaques des créatures (Compétences/Effets). | ✅ Terminé |
-| **Étape 4** : Récompenses | Attribution de Perles, de consommables et de bibelots via un système de rareté dynamique. | ✅ Terminé |
-| **Étape 5** : Sauvegarde/Chargement | Sérialisation et désérialisation sécurisée des données de jeu (binaire) pour l'état du plongeur, l'inventaire, et la position sur la carte. | ✅ Terminé |
-| **Étape 6** : Compétences | Gestion des Compétences du Joueur et des Créatures avec coûts (PV/Oxygène), Cooldowns et ciblage. | ✅ Terminé |
-| **Étape 7** : Cartographie | Génération procédurale des paliers (tiers) en exploration avec zones spéciales (Boss, Trésors, Marchands). | ✅ Terminé |
+| **Étape 1** : Génération Créatures | Système de génération de créatures marines (Kraken, Requin, etc.) avec rareté pondérée et groupes de monstres. | ✅ |
+| **Étape 2 & 3** : Combat | Système de combat au tour par tour, gestion de la Fatigue et consommation d'Oxygène, et attaques des créatures (Compétences/Effets). | ✅ |
+| **Étape 4** : Récompenses | Attribution de Perles, de consommables et de bibelots via un système de rareté dynamique. | ✅ |
+| **Étape 5** : Sauvegarde/Chargement | Sérialisation et désérialisation sécurisée des données de jeu (binaire) pour l'état du plongeur, l'inventaire, et la position sur la carte. | ✅ |
+| **Étape 6** : Compétences | Gestion des Compétences du Joueur et des Créatures avec coûts (PV/Oxygène), Cooldowns et ciblage. | ✅ |
+| **Étape 7** : Cartographie | Génération procédurale des paliers (tiers) en exploration avec zones spéciales (Boss, Trésors, Marchands). | ✅ |
 
 ---
 
