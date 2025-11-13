@@ -62,14 +62,14 @@ Explorez la documentation détaillée du jeu :
 
 ### 🎮 Gameplay
 
-* **[Mécaniques de Jeu](.../Mécaniques-de-Jeu)** : Description du système de combat, des ressources (Oxygène/Fatigue) et du calcul des dégâts.
-* **[Créatures Marines](.../Créatures-Marines)** : Détail des créatures et de leurs comportements (basé sur `creatures.conf`).
-* **[Inventaire & Équipement](.../Inventaire-&-Équipement)** : Fonctionnement des Consommables et des **Bibelots** (basé sur `bibelots.conf`).
-* **[Compétences](.../Compétences)** : Coûts, Cooldowns et types de ciblage des compétences du joueur et des créatures (basé sur `plongeur/competences.conf` et `bestiaire/competences.conf`).
+* **[Mécaniques de Jeu](Mécaniques-de-Jeu)** : Description du système de combat, des ressources (Oxygène/Fatigue) et du calcul des dégâts.
+* **[Créatures Marines](Créatures-Marines)** : Détail des créatures et de leurs comportements (basé sur `creatures.conf`).
+* **[Inventaire & Équipement](Inventaire-&-Équipement)** : Fonctionnement des Consommables et des **Bibelots** (basé sur `bibelots.conf`).
+* **[Compétences](Compétences)** : Coûts, Cooldowns et types de ciblage des compétences du joueur et des créatures (basé sur `plongeur/competences.conf` et `bestiaire/competences.conf`).
 
 ### 💻 Architecture & Configuration
 
-* **[Architecture du Code](.../Architecture-du-Code)** : Structure des fichiers et rôles des modules C (`joueur.c`, `creatures.c`, `sauvegarde.c`, etc.).
-* **[API des Actions](.../API-des-Actions)** : Documentation complète des types d'actions (`DEGATS_SCALES`, `MODIFIER_STAT`, `APPLIQUER_EFFET`, etc.) disponibles dans les fichiers de configuration.
-* **[Système de Rareté](.../Système-de-Rareté)** : Explication du tirage pondéré et des poids appliqués aux différentes raretés (Commun, Abérant).
-* **[Effets de Statut](.../Effets-de-Statut)** : Liste et impact précis de tous les effets (POISON, PARALYSIE, DEFENSE\_AUGMENTEE, etc.).
+* **[Architecture du Code](Architecture-du-Code)** : Structure des fichiers et rôles des modules C (`joueur.c`, `creatures.c`, `sauvegarde.c`, etc.).
+* **[API des Actions](API-des-Actions)** : Documentation complète des types d'actions (`DEGATS_SCALES`, `MODIFIER_STAT`, `APPLIQUER_EFFET`, etc.) disponibles dans les fichiers de configuration.
+* **[Système de Rareté](Système-de-Rareté)** : Explication du tirage pondéré et des poids appliqués aux différentes raretés (Commun, Abérant).
+* **[Effets de Statut](Effets-de-Statut)** : Liste et impact précis de tous les effets (POISON, PARALYSIE, DEFENSE\_AUGMENTEE, etc.).
