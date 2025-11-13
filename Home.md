@@ -15,7 +15,7 @@ Ce projet a été réalisé par le **Groupe 2** de l'ESGI (3ESGI IABD CL B ALT R
 Le projet a couvert toutes les étapes initialement demandées par les consignes.
 
 | Étape | Description | Statut |
-| :--- | :--- | :--- |
+| :--- | :--- | :---: |
 | **Étape 1** : Génération Créatures | Système de génération de créatures marines (Kraken, Requin, etc.) avec rareté pondérée et groupes de monstres. | ✅ |
 | **Étape 2 & 3** : Combat | Système de combat au tour par tour, gestion de la Fatigue et consommation d'Oxygène, et attaques des créatures (Compétences/Effets). | ✅ |
 | **Étape 4** : Récompenses | Attribution de Perles, de consommables et de bibelots via un système de rareté dynamique. | ✅ |
