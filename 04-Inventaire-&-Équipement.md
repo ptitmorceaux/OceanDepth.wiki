@@ -38,6 +38,7 @@ Les Bibelots (`liste_bibelots`) sont des équipements passifs qui confèrent des
 
 * **Mécanique d'application** : À l'acquisition (`ajouterBibelot`), l'objet applique immédiatement ses actions au plongeur.
 * **Mécanique de désapplication** : Si le Bibelot est retiré (par exemple pour un système de limite), toutes ses actions sont inversées (via `REVERSE` dans `appliquerActionsObjet`). Ceci est crucial pour les modificateurs de stats et les immunités.
+* **Effets cumulatifs et progression** : Si le joueur acquiert plusieurs fois le même bibelot, les effets se cumulent. Par exemple, posséder deux **Bagues en Corail** donne **+10 Défense** au total (+5 par bague). Cette mécanique permet d'amplifier les bonus en collectant des doublons, et **c'est ainsi que le joueur évolue** dans le jeu (il n'y a pas de système de niveaux). La progression se fait donc par l'accumulation d'armes, de bibelots et de compétences (grâce à l'exploration). Les immunités ne se cumulent pas (une seule instance suffit pour être immunisé à un effet).
 
 | Bibelot (ID) | Rareté | Effet Passif / Immunité | Actions Appliquées |
 | :--- | :--- | :--- | :--- |
