@@ -43,10 +43,4 @@ Le fichier `global.h` définit tous les types de données fondamentaux du jeu (s
 * **Structures** : `Plongeur`, `CreatureMarine`, `Sauvegarde`, `TierMap`, `EtatCombat`.
 * **Enums** : `Rarete`, `Effet`, `ActionType`, `CiblageType`, `ZoneType`.
 
-La majorité des fichiers `.c` n'incluent que leur propre `.h` et les en-têtes des modules dont ils dépendent, maintenant une faible dépendance croisée.
-
 ---
-
-### Prochaine étape
-
-Voulez-vous détailler l'**API des Actions** pour expliquer comment les actions sont lues et exécutées (Dégâts Scalés, Modification de Stats, etc.) ?
