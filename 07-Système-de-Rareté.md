@@ -25,6 +25,8 @@ La fonction (`conf.c`) utilise les constantes `RARETE_POIDS_MAX = 100` et `RARET
 
 **Formule :** `Poids = 100 / (niveau_de_rarete ^ 1.2)`
 
+*[Voir sa representation graphique sur desmos.com](https://www.desmos.com/calculator/srums3bofj)*
+
 ### Poids et Probabilités Résultantes
 
 Voici les poids calculés par `rareteToPoids(Rarete r)` :
