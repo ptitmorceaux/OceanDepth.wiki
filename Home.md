@@ -69,7 +69,8 @@ Explorez la documentation détaillée du jeu :
 
 ### 💻 Architecture & Configuration
 
-* **[Architecture du Code](11-Architecture-du-Code)** : Structure des fichiers et rôles des modules C (`joueur.c`, `creatures.c`, `sauvegarde.c`, etc.).
-* **[API des Actions](12-API-des-Actions)** : Documentation complète des types d'actions (`DEGATS_SCALES`, `MODIFIER_STAT`, `APPLIQUER_EFFET`, etc.) disponibles dans les fichiers de configuration.
-* **[Système de Rareté](13-Système-de-Rareté)** : Explication du tirage pondéré et des poids appliqués aux différentes raretés (Commun, Abérant).
-* **[Effets de Statut](14-Effets-de-Statut)** : Liste et impact précis de tous les effets (POISON, PARALYSIE, DEFENSE\_AUGMENTEE, etc.).
+* **[Architecture du Code](05-Architecture-du-Code)** : Structure des fichiers et rôles des modules C (`joueur.c`, `creatures.c`, `sauvegarde.c`, etc.).
+* **[API des Actions](06-API-des-Actions)** : Documentation complète des types d'actions (`DEGATS_SCALES`, `MODIFIER_STAT`, `APPLIQUER_EFFET`, etc.) disponibles dans les fichiers de configuration.
+* **[Système de Rareté](07-Système-de-Rareté)** : Explication du tirage pondéré et des poids appliqués aux différentes raretés (Commun, Abérant).
+* **[Effets de Statut](08-Effets-de-Statut)** : Liste et impact précis de tous les effets (POISON, PARALYSIE, DEFENSE\_AUGMENTEE, etc.).
+* **[Système de Sauvegarde](10-Système-de-Sauvegarde)** : Format binaire, fichier temporaire et mécanismes de sauvegarde/chargement sécurisés. 
