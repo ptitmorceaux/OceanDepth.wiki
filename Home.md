@@ -64,13 +64,14 @@ Explorez la documentation détaillée du jeu :
 
 * **[Mécaniques de Jeu](01-Mécaniques-de-Jeu)** : Description du système de combat, des ressources (Oxygène/Fatigue) et du calcul des dégâts.
 * **[Créatures Marines](02-Créatures-Marines)** : Détail des créatures et de leurs comportements (basé sur `creatures.conf`).
-* **[Inventaire & Équipement](03-Inventaire-&-Équipement)** : Fonctionnement des Consommables et des **Bibelots** (basé sur `bibelots.conf`).
-* **[Compétences](04-Compétences)** : Coûts, Cooldowns et types de ciblage des compétences du joueur et des créatures (basé sur `plongeur/competences.conf` et `bestiaire/competences.conf`).
+* **[Gestion des Paliers](03-Gestion‐des‐Paliers)** : Génération procédurale des paliers, chemins garantis, zones spéciales et système de seed.
+* **[Inventaire & Équipement](04-Inventaire-&-Équipement)** : Fonctionnement des Consommables et des **Bibelots** (basé sur `bibelots.conf`).
+* **[Compétences](05-Compétences)** : Coûts, Cooldowns et types de ciblage des compétences du joueur et des créatures (basé sur `plongeur/competences.conf` et `bestiaire/competences.conf`).
 
 ### 💻 Architecture & Configuration
 
-* **[Architecture du Code](05-Architecture-du-Code)** : Structure des fichiers et rôles des modules C (`joueur.c`, `creatures.c`, `sauvegarde.c`, etc.).
-* **[API des Actions](06-API-des-Actions)** : Documentation complète des types d'actions (`DEGATS_SCALES`, `MODIFIER_STAT`, `APPLIQUER_EFFET`, etc.) disponibles dans les fichiers de configuration.
-* **[Système de Rareté](07-Système-de-Rareté)** : Explication du tirage pondéré et des poids appliqués aux différentes raretés (Commun, Abérant).
-* **[Effets de Statut](08-Effets-de-Statut)** : Liste et impact précis de tous les effets (POISON, PARALYSIE, DEFENSE\_AUGMENTEE, etc.).
+* **[Architecture du Code](06-Architecture-du-Code)** : Structure des fichiers et rôles des modules C (`joueur.c`, `creatures.c`, `sauvegarde.c`, etc.).
+* **[API des Actions](07-API-des-Actions)** : Documentation complète des types d'actions (`DEGATS_SCALES`, `MODIFIER_STAT`, `APPLIQUER_EFFET`, etc.) disponibles dans les fichiers de configuration.
+* **[Système de Rareté](08-Système-de-Rareté)** : Explication du tirage pondéré et des poids appliqués aux différentes raretés (Commun, Abérant).
+* **[Effets de Statut](09-Effets-de-Statut)** : Liste et impact précis de tous les effets (POISON, PARALYSIE, DEFENSE\_AUGMENTEE, etc.).
 * **[Système de Sauvegarde](10-Système-de-Sauvegarde)** : Format binaire, fichier temporaire et mécanismes de sauvegarde/chargement sécurisés. 
