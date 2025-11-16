@@ -23,10 +23,10 @@ Le champ `ciblage` détermine l'entité ou le groupe sur lequel la compétence s
 
 | Type de Ciblage | Cible | Implémentation |
 | :--- | :--- | :--- |
-| `ENNEMI_UNIQUE` | Une seule créature ennemie (ou le plongeur). | **Implémenté** (utilisé pour les attaques et debuffs). |
-| `SOI_MEME` | Le lanceur de la compétence. | **Implémenté** (utilisé pour les buffs/soins/sacrifices). |
-| `GROUPE_ALLIE` | Cible un allié aléatoire dans le groupe (incluant le lanceur). | **Implémenté** (uniquement côté créature pour l'instant). |
-| `GROUPE_ENNEMI` | Cible tous les ennemis du groupe. | **Non Implémenté** (mentionné dans la liste des types de ciblage). |
+| `ENNEMI_UNIQUE` | Une seule créature ennemie (ou le plongeur). | **✅** (utilisé pour les attaques et debuffs). |
+| `SOI_MEME` | Le lanceur de la compétence. | **✅** (utilisé pour les buffs/soins/sacrifices). |
+| `GROUPE_ALLIE` | Cible un allié aléatoire dans le groupe (incluant le lanceur). | **✅** (uniquement côté créature pour l'instant). |
+| `GROUPE_ENNEMI` | Cible tous les ennemis du groupe. | **❌** |
 
 ---
 
@@ -50,8 +50,8 @@ Les créatures utilisent des compétences pour appliquer des effets stratégique
 
 | Créature | Nom de la Compétence | Ciblage | Cooldown | Actions Clés |
 | :--- | :--- | :--- | :--- | :--- |
-| **Requin** | **Morsure Hémorragique** | `ENNEMI_UNIQUE` | 2 tours | `DEGATS_SCALES`, `APPLIQUER_EFFET:SAIGNEMENT:3:50` (50% chance) |
-| **Méduse** | **Dard Paralysant** | `ENNEMI_UNIQUE` | 3 tours | `DEGATS_SCALES`, `APPLIQUER_EFFET:PARALYSIE:1:30` (30% chance) |
-| **Crabe Géant** | **Garde Crabe** | `SOI_MEME` | 4 tours | `APPLIQUER_EFFET:DEFENSE_AUGMENTEE:3:100` (Augmente la DEF de 50%) |
+| **Requin** | **Morsure Hémorragique** | `ENNEMI_UNIQUE` | 2 tours | `DEGATS_SCALES`, `APPLIQUER_EFFET:SAIGNEMENT:3:50` (3 tours, 50% chance) |
+| **Méduse** | **Dard Paralysant** | `ENNEMI_UNIQUE` | 3 tours | `DEGATS_SCALES`, `APPLIQUER_EFFET:PARALYSIE:1:30` (1 tour, 30% chance) |
+| **Crabe Géant** | **Garde Crabe** | `SOI_MEME` | 4 tours | `APPLIQUER_EFFET:DEFENSE_AUGMENTEE:3:100` (Augmente la DEF de 50% pendant 3 tours, 100% chance) |
 | **Kraken Ancien** | **Étreinte Tentaculaire** | `ENNEMI_UNIQUE` | 4 tours | `DEGATS_SCALES:attaque:150`, `APPLIQUER_EFFET:ETREINTE:2:60` |
 | **Reine Abyssale** | **Soin Régénérateur** | `GROUPE_ALLIE` | 4 tours | `MODIFIER_STAT:pv:50` (Soin ciblé aléatoire sur un allié) |
