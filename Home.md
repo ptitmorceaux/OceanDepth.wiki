@@ -41,8 +41,7 @@ Le projet a couvert toutes les étapes initialement demandées par les consignes
 Le projet requiert un environnement de compilation C/C++ (GCC) et l'outil `make`.
 
 * **Linux** : Installer `build-essential` et `valgrind` (`sudo apt install build-essential valgrind -y`).
-* **Windows** : L'environnement est recommandé via MSYS2.
-* **Assets** : Télécharger les assets pour le bon fonctionnement du jeu.
+* **Windows** : L'environnement est recommandé via [MSYS2](https://github.com/Loki1412e/OceanDepth/blob/main/documentation/setup_windows_msys2.md).
 
 ### Commandes de Lancement
 
@@ -50,9 +49,10 @@ Depuis le dossier racine du projet (`OceanDepth/`) :
 
 | Commande | Description |
 | :--- | :--- |
-| `make -C code/ run` | Compilation et lancement du jeu. |
-| `make -C code/ debug` | Compilation en mode debug (plus verbeux). |
-| `make -C code/ valgrind` | Compilation et vérification des fuites mémoire (Linux/macOS). |
+| `make -C code/ clean` | Nettoyage des fichiers compilés |
+| `make -C code/ run` | Compilation et lancement du jeu |
+| `make -C code/ debug` | Compilation en mode debug |
+| `make -C code/ valgrind` | Compilation en mode debug et vérification des fuites mémoire (Linux) |
 
 ---
 
