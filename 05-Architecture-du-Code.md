@@ -42,5 +42,3 @@ Le fichier `global.h` définit tous les types de données fondamentaux du jeu (s
 
 * **Structures** : `Plongeur`, `CreatureMarine`, `Sauvegarde`, `TierMap`, `EtatCombat`.
 * **Enums** : `Rarete`, `Effet`, `ActionType`, `CiblageType`, `ZoneType`.
-
----
