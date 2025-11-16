@@ -94,3 +94,11 @@ La carte est générée de manière procédurale (via `build_tier`) à partir d'
 * **Mouvement** : Les déplacements sont effectués avec les touches **Z, Q, S, D** et consomment de l'Oxygène.
 * **Nettoyage de Zone** : Après avoir vaincu un monstre ou découvert un trésor/marchand, la zone redevient un `ZONE_PATH` (chemin sûr) et est marquée comme **nettoyée** (`cleared_cells`) pour empêcher de ré-interagir avec elle au cours du même palier.
 * **Palier Suivant** : Vaincre le `ZONE_BOSS` permet de progresser au palier suivant (`tier++`), réinitialisant la carte et la Fatigue du joueur.
+
+### 3.3. Utilisation des Compétences en Exploration
+
+En phase d'exploration (hors combat), seules les **compétences de ciblage `SOI_MEME`** peuvent être utilisées via la touche **C**.
+
+* **Limitation** : Les compétences ciblant des ennemis (`ENNEMI_UNIQUE`, `GROUPE_ENNEMI`) ou des alliés (`GROUPE_ALLIE`) ne sont **pas** disponibles en exploration.
+* **Avantage** : L'utilisation de compétences en exploration **ne consomme pas** d'actions (pas d'impact sur la Fatigue), mais consomme toujours leur coût en Oxygène et/ou PV.
+* **Exemples** : Les compétences comme **Concentration** (sacrifie PV pour regagner de l'O2) ou **Second Souffle** (soin d'urgence) sont particulièrement utiles pour gérer les ressources entre les combats.
