@@ -80,7 +80,7 @@ La carte est générée de manière procédurale (via `build_tier`) à partir d'
 
 | Symbole | Type de Zone | Description |
 | :--- | :--- | :--- |
-| **🌊** (par défaut) | `ZONE_PATH` | Chemin d'exploration sûr. |
+| (vide par défaut) | `ZONE_PATH` | Chemin d'exploration sûr. |
 | **🪨** | `ZONE_BLOCKED` | Passage bloqué (ne peut être traversé). |
 | **🪙** | `ZONE_TREASURE` | Contient un trésor aléatoire (Perles, Consommables, Bibelots, Armes). |
 | **👹** | `ZONE_BOSS` | Contient le monstre Boss de fin de palier (Dangerosité = 5). |
