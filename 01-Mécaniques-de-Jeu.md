@@ -86,6 +86,7 @@ La carte est générée de manière procédurale (via `build_tier`) à partir d'
 | **👹** | `ZONE_BOSS` | Contient le monstre Boss de fin de palier (Dangerosité = 5). |
 | **🐙** | `ZONE_MONSTER` | Contient un groupe de créatures marines (Dangerosité = 1 par défaut). |
 | **🧐** | `ZONE_MERCHANT` | Zone du marchand permettant d'acheter des objets contre des perles. |
+| **🫧** | `ZONE_BUBBLE` | Régénère tout l'oxygène, réduit la fatigue de moitié et restaure 10% des PV max. |
 | **🤿** | `(Joueur)` | Représente la position actuelle du plongeur. |
 
 ### 3.2. Mouvements et Progression
