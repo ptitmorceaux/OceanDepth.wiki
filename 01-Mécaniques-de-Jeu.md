@@ -21,12 +21,14 @@ L'Oxygène est la ressource la plus volatile, car elle est consommée par la pro
 
 ### 1.2. Fatigue
 
-La Fatigue limite le nombre d'actions (attaques et compétences) que le plongeur peut effectuer par tour de combat.
+La Fatigue limite le nombre d'actions (attaques et compétences) que le plongeur peut effectuer par tour de combat. **Plus la Fatigue est élevée, moins le joueur dispose d'actions par tour.**
 
 * **Capacité Max** : 10 points (configurable via `fatigue_max` dans `stats.conf`).
-* **Gain** : Augmente de `+1` par attaque ou compétence utilisée.
+* **Gain** : Augmente de `+1` à chaque fois qu'une action est effectuée (Attaque, Compétence, Changement d'Arme).
+* **Accumulation** : La Fatigue s'accumule au fil du combat et **persiste entre les combats** jusqu'à ce qu'elle soit réduite.
 * **Perte (Repos)** : Diminue de **10% de la Fatigue Max** lorsque le joueur choisit l'action "Se reposer / Passer le tour".
-* **Calcul des actions restantes** (`combat.c`):
+* **Réinitialisation** : La Fatigue est remise à 0 lors du passage au palier suivant (après avoir vaincu le Boss).
+* **Calcul des actions disponibles par tour** (`combat.c`):
     * **0% - 20% Fatigue** : 3 actions max
     * **21% - 60% Fatigue** : 2 actions max
     * **61% - 99% Fatigue** : 1 action max
@@ -46,7 +48,27 @@ Le combat est un affrontement au tour par tour contre un groupe de créatures.
 4.  **Attaque des créatures les plus lentes** : Les créatures dont la `vitesse` est **strictement inférieure** à celle du joueur attaquent.
 5.  **Nettoyage** : Décrémentation des durées des effets actifs et des Cooldowns de compétences pour toutes les entités.
 
-### 2.2. Calcul des Dégâts
+### 2.2. Tour du Joueur
+
+Pendant son tour, le joueur dispose d'un nombre d'actions déterminé par son niveau de **Fatigue** (voir section 1.2). Le joueur peut effectuer les actions suivantes :
+
+| Action | Effet | Coût |
+| :--- | :--- | :--- |
+| **Attaquer** | Inflige des dégâts avec l'arme équipée (applique les actions définies dans `armes.conf`). | +1 Fatigue + Coût O2 de l'arme |
+| **Utiliser Compétence** | Lance une compétence ciblant un ennemi, soi-même ou le groupe. Toutes les compétences sont utilisables en combat. | +1 Fatigue + Coût O2/PV de la compétence |
+| **Utiliser Objet** | Consomme un objet de l'inventaire (soin, antidote, oxygène, etc.). | Aucun (n'augmente pas la Fatigue) |
+| **Changer d'Arme** | Équipe une autre arme de l'arsenal. | Coût O2 de la nouvelle arme |
+| **Fuir** | Tente de quitter le combat (succès non garanti). | Met fin au tour |
+| **Se Reposer** | Passe le tour pour récupérer de la Fatigue (-10% Fatigue Max). | Met fin au tour |
+
+**Notes** :
+* Le nombre d'actions disponibles est recalculé à chaque action en fonction du pourcentage de Fatigue.
+* Utiliser un objet **ne consomme pas** d'action (ne compte pas dans la limite d'actions par tour).
+* Une fois toutes les actions épuisées ou si le joueur choisit de se reposer/fuir, le tour passe aux créatures lentes.
+
+### 2.3. Calcul des Dégâts
+
+### 2.3. Calcul des Dégâts
 
 Le jeu utilise un système d'actions (basé sur l'`API des Actions`) qui permet de varier les formules de dégâts.
 
@@ -56,7 +78,7 @@ Le jeu utilise un système d'actions (basé sur l'`API des Actions`) qui permet 
 * **Dégâts Perforants** : Utilisent `DEGATS_PERFORANTS` qui ignorent une partie de la défense de la cible (ex: Harpon Trident en Fer ignore 15 DEF).
 * **Modificateurs par Effet** : Les effets de statut (ex: **MALEDICTION_OCEAN**) modifient le montant final des dégâts infligés ou subis.
 
-### 2.3. Effets de Statut (Effets)
+### 2.4. Effets de Statut (Effets)
 
 Les effets de statut sont ajoutés ou retirés via les actions, les objets ou les attaques de créatures.
 
