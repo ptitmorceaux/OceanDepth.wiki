@@ -84,7 +84,7 @@ La carte est générée de manière procédurale (via `build_tier`) à partir d'
 | **🪨** | `ZONE_BLOCKED` | Passage bloqué (ne peut être traversé). |
 | **🪙** | `ZONE_TREASURE` | Contient un trésor aléatoire (Perles, Consommables, Bibelots, Armes). |
 | **👹** | `ZONE_BOSS` | Contient le monstre Boss de fin de palier (Dangerosité = 5). |
-| **🐙** | `ZONE_MONSTER` | Contient un groupe de créatures marines (Dangerosité = 1 par défaut). |
+| **🐙** | `ZONE_MONSTER` | Contient un groupe de créatures marines (Dangerosité de 1 à 4). Plus la dangerosité est haute plus elle est rare. |
 | **🧐** | `ZONE_MERCHANT` | Zone du marchand permettant d'acheter des objets contre des perles. |
 | **🫧** | `ZONE_BUBBLE` | Régénère tout l'oxygène, réduit la fatigue de moitié et restaure 10% des PV max. |
 | **🤿** | `(Joueur)` | Représente la position actuelle du plongeur. |
