@@ -1,6 +1,6 @@
 # 🌊 OceanDepth 🤿🪙🐙 : L'Exploration Abyssale (Projet C)
 
-[![Build MultiArch64 C/C++ Project](https://github.com/Loki1412e/OceanDepth/actions/workflows/build.yml/badge.svg)](https://github.com/Loki1412e/OceanDepth/actions/workflows/build.yml)
+[![Build MultiArch64 C/C++ Project](https://github.com/ptitmorceaux/OceanDepth/actions/workflows/build.yml/badge.svg)](https://github.com/ptitmorceaux/OceanDepth/actions/workflows/build.yml)
 
 ## 📖 Introduction
 
@@ -41,7 +41,7 @@ Le projet a couvert toutes les étapes initialement demandées par les consignes
 Le projet requiert un environnement de compilation C/C++ (GCC) et l'outil `make`.
 
 * **Linux** : Installer `build-essential` et `valgrind` (`sudo apt install build-essential valgrind -y`).
-* **Windows** : L'environnement est recommandé via [MSYS2](https://github.com/Loki1412e/OceanDepth/blob/main/documentation/setup_windows_msys2.md).
+* **Windows** : L'environnement est recommandé via [MSYS2](https://github.com/ptitmorceaux/OceanDepth/blob/main/documentation/setup_windows_msys2.md).
 
 ### Commandes de Lancement
 
